@@ -1,0 +1,8 @@
+Hi there! 👋
+
+This bot keeps track of player ratings and updates them after each game.
+
+Main commands:
+
+/add_player – register a new player 👤
+/add_game_result – register a game result 🎯

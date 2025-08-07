@@ -1,0 +1,39 @@
+[tool.poetry]
+name = "rttf-bot"
+version = "0.1.0"
+description = ""
+authors = ["Annovid <nil.nil532@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10.12"
+alembic = "^1.13.1"
+sqlalchemy = "^2.0.29"
+ruff = "^0.3.6"
+shikimori-api = "^1.0.1"
+pydantic = "^2.9.0"
+pytest = "^8.3.3"
+python-telegram-bot = "^21.6"
+bs4 = "^0.0.2"
+pydantic-settings = "^2.6.0"
+psycopg2 = "^2.9.10"
+mypy = "^1.13.0"
+black = "^24.10.0"
+sentry-sdk = "^2.19.2"
+telegram = "^0.0.1"
+telebot = "^0.0.5"
+tenacity = "^9.0.0"
+python-logging-loki = "^0.3.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+
+line-length = 88
+
+[tool.ruff.format]
+quote-style = "single"

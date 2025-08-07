@@ -3,7 +3,7 @@
 ## Установка зависимостей
 
 ```shell
-python 3.12 -m venv venv
+python3.12 -m venv venv
 source venv/bin/activate
 pip install poetry==1.8.4
 poetry install
