@@ -17,6 +17,7 @@ STATE_COMMAND_MATCHING: dict[
     StateMachine.TYPE_PLAYER_12: add_game_result.type_player_12,
     StateMachine.TYPE_PLAYER_21: add_game_result.type_player_21,
     StateMachine.TYPE_PLAYER_22: add_game_result.type_player_22,
+    StateMachine.TYPE_SCORE: add_game_result.type_score,
 }
 
 

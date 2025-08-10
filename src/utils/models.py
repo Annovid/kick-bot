@@ -7,13 +7,14 @@ from utils.custom_logger import logger
 
 
 class StateMachine(enum.Enum):
-    MAIN = 'main_state'
-    TYPE_PLAYER_LOGIN = 'add_player_login'
-    TYPE_PLAYER_NAME = 'add_player_name'
-    TYPE_PLAYER_11 = 'type_player_11'
-    TYPE_PLAYER_12 = 'type_player_12'
-    TYPE_PLAYER_21 = 'type_player_21'
-    TYPE_PLAYER_22 = 'type_player_22'
+    MAIN = 'MAIN_STATE'
+    TYPE_PLAYER_LOGIN = 'ADD_PLAYER_LOGIN'
+    TYPE_PLAYER_NAME = 'ADD_PLAYER_NAME'
+    TYPE_PLAYER_11 = 'TYPE_PLAYER_11'
+    TYPE_PLAYER_12 = 'TYPE_PLAYER_12'
+    TYPE_PLAYER_21 = 'TYPE_PLAYER_21'
+    TYPE_PLAYER_22 = 'TYPE_PLAYER_22'
+    TYPE_SCORE = 'TYPE_SCORE'
 
     def to_dict(self):
         """Сериализация ENUM в словарь."""

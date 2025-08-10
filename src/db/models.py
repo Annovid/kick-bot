@@ -82,6 +82,20 @@ class DBPlayer(Base):
             raise ValueError(f"Player with login {player.login} already exists")
 
 
+    @classmethod
+    def change_rating(cls, session: sa.orm.Session, player_login: str, delta: int) -> None:
+        db_player = session.get(cls, player_login)
+        if not db_player:
+            raise ValueError(f"Player with login {player_login} not found")
+
+        try:
+            db_player.rating += delta
+            session.commit()
+        except sa.exc.SQLAlchemyError as e:
+            session.rollback()
+            raise ValueError(f"Failed to update rating: {str(e)}")
+
+
 class DBGameResult(Base):
     __tablename__ = 'game_results'
 
